@@ -39,6 +39,9 @@ def run(payload):
             os.link(stage,output)
         return {'output':str(output),'segments':segments,'duration':autoclip.probe(str(output))[0]}
     if action=='srt':return {'cues':autoclip.parse_srt(str(local_file(payload['input'])))}
+    if action == 'narration':
+        from narration import check_narration
+        return check_narration(payload)
     if action=='voice_activity':
         import numpy as np
         from voice_energy import _energy_timestamps

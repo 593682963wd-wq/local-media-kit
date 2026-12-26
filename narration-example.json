@@ -1,0 +1,7 @@
+{
+  "action": "narration",
+  "duration": 4,
+  "intervals": [[0.1, 1.6], [2.2, 3.7]],
+  "text": "窗外白云飘过，花园开满鲜花。",
+  "limits": {"min_rate": 2, "max_rate": 6, "max_pause": 1, "max_edge": 1.5}
+}
